@@ -1,0 +1,2 @@
+[32mINFO    [0m AutomationLogger:test_order_product_ddt.py:16 Running test with product: computer
+[32mINFO    [0m AutomationLogger:test_order_product_ddt.py:28 Order status: Billing Address
